@@ -1,0 +1,11 @@
+{
+  "name": "countercyclical",
+  "version": "0.4.3",
+  "description": "Search and cite private research, compare investment memos and organize diligence in your authorized Countercyclical workspace. Changes require explicit permissions.",
+  "author": {
+    "name": "Countercyclical LLC",
+    "url": "https://countercyclical.com"
+  },
+  "homepage": "https://countercyclical.com",
+  "privacyPolicyUrl": "https://countercyclical.com/privacy"
+}

@@ -1,0 +1,6 @@
+{
+  "countercyclical": {
+    "type": "http",
+    "url": "https://api.countercyclical.io/mcp"
+  }
+}
