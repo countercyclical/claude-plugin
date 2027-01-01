@@ -7,5 +7,13 @@
     "url": "https://countercyclical.com"
   },
   "homepage": "https://countercyclical.com",
-  "privacyPolicyUrl": "https://countercyclical.com/privacy"
+  "privacyPolicyUrl": "https://countercyclical.com/privacy",
+  "repository": "https://github.com/countercyclical/claude-plugin",
+  "keywords": [
+    "investment research",
+    "due diligence",
+    "research management",
+    "investment memos",
+    "market intelligence"
+  ]
 }
