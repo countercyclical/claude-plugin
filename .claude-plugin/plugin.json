@@ -1,11 +1,19 @@
 {
   "name": "countercyclical",
   "version": "0.4.3",
-  "description": "Search and cite private research, compare investment memos and organize diligence in your authorized Countercyclical workspace. Changes require explicit permissions.",
+  "description": "Countercyclical is the fully end-to-end market intelligence platform purpose-built for modern investment research & due diligence teams.",
   "author": {
     "name": "Countercyclical LLC",
     "url": "https://countercyclical.com"
   },
   "homepage": "https://countercyclical.com",
-  "privacyPolicyUrl": "https://countercyclical.com/privacy"
+  "privacyPolicyUrl": "https://countercyclical.com/privacy",
+  "repository": "https://github.com/countercyclical/claude-plugin",
+  "keywords": [
+    "investment research",
+    "due diligence",
+    "research management",
+    "investment memos",
+    "market intelligence"
+  ]
 }
