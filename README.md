@@ -1,12 +1,8 @@
 # Countercyclical
 
-Countercyclical is a research management system (RMS) built for investment research and due diligence teams. The Countercyclical plugin for Claude connects your team's memos, reports and diligence tasks to the conversation.
+Countercyclical is a research management system (RMS) built for investment research and due diligence teams. Connect Claude to your workspace to find the memo behind an assumption, compare what changed between reviews and see which risks still need evidence. Follow links to the original records and turn the findings into a brief for your investment committee.
 
-## Prepare for your next investment committee meeting
-
-Ask Claude what changed since your last review. Compare two dated memos, see which assumptions held up and identify risks that still need evidence. Follow the links to the original records to check dates, context and sources. Use those findings to draft a brief that lays out the case for and against your investment thesis.
-
-After the meeting, turn open questions into follow-up tasks or draft a memo update. Review the proposed changes before saving them to your workspace.
+After the meeting, draft follow-up tasks or update an investment memo. You start with read and search access. You choose which changes to enable on this connection, subject to your workspace permissions. Review the proposed changes before saving them.
 
 ## Try asking Claude
 
